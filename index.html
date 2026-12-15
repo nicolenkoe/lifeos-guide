@@ -1,0 +1,22 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Мои дела · Инструкция для Windows</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1070px;padding:4vw;background:#111b23;color:#f6faf8;font:18px/1.5 system-ui}a,button{color:#70edbb;cursor:pointer;font:inherit}nav,section{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{padding-bottom:18px;border-bottom:1px solid #41525c}b,summary{color:#70edbb}h1{font-size:clamp(38px,6vw,74px);line-height:1.04;letter-spacing:-.045em;margin:40px 0 16px}p{color:#cad6da;max-width:740px}button{border:none;background:#70edbb;border-radius:32px;color:#111b23;padding:10px 20px;font-weight:bold}figure{position:relative;margin:30px 0 12px;aspect-ratio:16/9}video,#cover{width:100%;height:100%;border-radius:18px}#cover{position:absolute;inset:0;background:linear-gradient(#111b2330,#111b2360),url(poster-019.jpg) center/cover}#cover span{display:inline-grid;place-items:center;background:#70edbb;border-radius:50%;width:82px;height:82px;font-size:36px;padding-left:4px;box-shadow:0 6px 36px #0005}summary{cursor:pointer;font-weight:bold;padding:16px 0}details{border-top:1px solid #41525c}small{color:#ffeb9d}h2{margin-top:42px}
+</style>
+<nav><strong>✓ Мои дела</strong><small>LifeOS  /  Windows</small></nav>
+<h1>Первый листок<br>за полторы минуты</h1><p>Запишите дело, надиктуйте ещё два и выберите, когда о них напомнить.</p>
+<button id="go">▶ Видеоинструкция</button>
+<figure><video controls playsinline preload="metadata" poster="poster-019.jpg" src="lesson-019.mp4"><track kind="subtitles" label="Русский" srclang="ru" src="steps-019.vtt"></video><button id="cover" aria-label="Смотреть со звуком"><span>▶</span></button></figure>
+<section><small>01:29 · 22 шага · Озвучка на русском</small><a href="lesson-019.mp4" download>Скачать MP4</a><a href="steps-019.vtt" download>Субтитры VTT</a></section>
+<p>В ролике показана версия 0.19. С версии 0.20 диктовка сразу добавляет дела. Чтобы повторить шаги из видео, откройте «Настройки» → «Приложение» и включите «Проверять текст после диктовки».</p>
+<h2>Как пользоваться листком</h2>
+<details open><summary>01　Добавить дело с клавиатуры</summary><p>Нажмите плюс слева вверху. Напишите «Купить молоко». Для следующего пункта нажмите Enter. Кнопка «Добавить» перенесёт строки в конец этого листка. Галочка отмечает выполнение. Снимите её, чтобы вернуть дело в работу.</p></details>
+<details><summary>02　Продиктовать несколько дел</summary><p>Нажмите микрофон и скажите «Позвонить врачу, следующая задача, забрать посылку». Другой разделитель — «ещё одно дело». Помолчите около трёх секунд или нажмите красный квадрат. При включённой проверке исправьте текст и нажмите «Добавить».</p></details>
+<details><summary>03　Настроить напоминание</summary><p>Щёлкните по делу правой кнопкой и выберите «Добавить напоминание». Выберите «Завтра» или дату, установите время и укажите, за сколько минут вас предупредить. Для нескольких сигналов добавьте отдельные интервалы. Нажмите «Сохранить». Рядом с делом появится будильник.</p></details>
+<details><summary>04　Посмотреть дела по дням</summary><p>Нажмите календарь справа вверху. Выберите «Сегодня», «Завтра» или число слева. Справа появится список на выбранный день. Задачи без назначенного времени находятся в разделе «Без даты».</p></details>
+<details><summary>05　Создать и назвать листок</summary><p>Щёлкните правой кнопкой в свободном месте заголовка, выберите «Добавить листок». Нажмите на название нового списка, напишите «Покупки» и сохраните. Для изменения названия также доступна команда «Переименовать список» на самом листке.</p></details>
+<details><summary>06　Передать список покупок</summary><p>С версии 0.20 в меню листка выберите «Поделиться листком…». Проверьте текст, скопируйте и вставьте в чат. Чтобы принять копию на компьютере, скопируйте сообщение целиком и откройте «Настройки» → «Данные» → «Вставить листок…». Повторяющиеся пункты пропускаются. На Android откройте «Листки и обмен». Изменения в копии остаются у получателя.</p></details>
+<script>
+const v=document.querySelector('video'),cover=document.querySelector('#cover');
+document.querySelector('#go').onclick=cover.onclick=()=>{v.scrollIntoView({block:'center'});v.muted=false;v.play().catch(()=>{cover.textContent='Повторить запуск'})};
+v.onplaying=()=>cover.hidden=true;v.onended=()=>cover.hidden=false;
+</script></html>
